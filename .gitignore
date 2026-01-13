@@ -1,0 +1,20 @@
+*.elc
+*.eln
+
+auto-save-list/
+eln-cache/
+elpa/
+
+# Local backup and lock files
+*~
+.\#*
+\#*\#
+
+# OS and editor cruft
+.DS_Store
+Thumbs.db
+
+# Personal secrets or machine-local overrides
+authinfo.gpg
+netrc
+env.el
